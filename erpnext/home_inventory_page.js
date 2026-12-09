@@ -284,7 +284,7 @@
 			const name = (l.existing || l.item_name || '').trim().slice(0, 140); if (!name) continue;
 			let code = null;
 			if (l.barcode && p.codes.some(c => c.text === l.barcode)) { const r = await call('erpnext.stock.utils.scan_barcode', { search_value: l.barcode }).catch(() => null); if (r && r.item_code) code = r.item_code; }
-			if (!code) { const f = await list('Item', { item_name: name, item_group: ['like', 'Home %'], disabled: 0 }, ['name']); code = f.length ? f[0].name : null; }
+			if (!code) { const f = await list('Item', { item_name: name, item_group: ['like', 'Home %'], disabled: 0 }, ['name']); code = f.length ? (f.find(x => (inBox || []).some(r => r.item === x.name)) || f[0]).name : null; } // two items can share a name: prefer the one already in this box
 			const img = code ? (await call('frappe.client.get_value', { doctype: 'Item', filters: code, fieldname: 'image' })).image : null;
 			lines.push(Object.assign({}, l, { name, code, has_img: !!img, crop: await cropBlob(p.bmp, l.bbox), keep: true, barcode: p.codes.some(c => c.text === l.barcode) ? l.barcode : '' }));
 		}

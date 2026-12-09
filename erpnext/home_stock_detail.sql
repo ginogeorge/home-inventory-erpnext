@@ -1,7 +1,3 @@
--- Query Report "Home Stock Detail" (Report type: Query Report, reference doctype: Bin).
--- One row per box, item and batch with the quantity in stock. The screen reads it with frappe.desk.query_report.run.
--- Replace 'Sample Home' with your company name. Batch items are summed from submitted Serial and Batch Bundles
--- (so expired batches still show); everything else comes from Bin.
 SELECT sbe.warehouse AS "Box:Link/Warehouse:220", b.item AS "Item:Link/Item:160", i.item_name AS "Name::220",
        b.name AS "Batch:Link/Batch:200", b.expiry_date AS "Expiry:Date:100", SUM(sbe.qty) AS "Qty:Float:80",
        i.image AS "Image::60"

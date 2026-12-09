@@ -1,5 +1,7 @@
 # Installing the screen and the Identify button in ERPNext
 
+_Last checked end to end on an ERPNext v15 test site on 2026-12-09: report, screen, Expiring, Confirm, Identify with a real Claude call, labels; no GL entries for the sample company._
+
 > **Adapted from a working setup. Try everything here on a test site first, and take a site backup before you touch a live one.** The `hinv` command line works without any of this; these pieces only add the in-ERPNext screen (works on a phone) and the Identify button.
 
 What you install, and what it needs:
@@ -16,7 +18,7 @@ Set up the company, item groups, warehouse tree and API user first (README, "Set
 ## 1. The stock report
 
 1. Open `/app/report/new`. Name: `Home Stock Detail`. Report type: **Query Report**. Reference doctype: `Bin`. Is standard: No.
-2. Paste `home_stock_detail.sql` into the query box. Replace both `'Sample Home'` with your company name.
+2. Paste `home_stock_detail.sql` into the query box. Replace both `'Sample Home'` with your company name. The file has no comment lines on purpose: Frappe only runs a report query that starts with `SELECT`, so do not add a comment above it. It returns one row per box, item and batch; batch items are summed from submitted Serial and Batch Bundles (so expired batches still show), everything else comes from Bin.
 3. Roles: System Manager, Stock Manager, Stock User. Save, then run it once to check it lists your stock.
 
 ## 2. The screen

@@ -138,3 +138,13 @@ class PrivacyScan(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+
+class ReportSqlTest(unittest.TestCase):
+    def test_report_sql_starts_with_select(self):
+        # Frappe refuses a Query Report whose query does not start with SELECT (check_safe_sql_query),
+        # so the file must not open with a comment. Found on a test site, 2026-12-09.
+        from pathlib import Path
+        sql = (Path(__file__).resolve().parent.parent / "erpnext" / "home_stock_detail.sql").read_text(encoding="utf-8")
+        self.assertTrue(sql.strip().lower().startswith("select"))
