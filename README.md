@@ -4,7 +4,7 @@
 
 A template for keeping a home inventory in [ERPNext](https://erpnext.com): every room, rack, shelf level and box is a warehouse; every box has a QR label; groceries carry best-before dates and show up in an "expiring" report; and a photo of a box can be read by Claude into a review table that you confirm before anything is posted. Every write is a dry run unless you say otherwise.
 
-The write-up that goes with it is the guide **How I Built a Home Inventory on ERPNext: QR Labels, Expiry Dates and AI Photo Put-Away**.
+The write-up that goes with it, with what worked and what broke: **[How I Built a Home Inventory on ERPNext: QR Labels, Expiry Dates and AI Photo Put-Away](https://ginojohn.com/home-inventory-erpnext)**.
 
 > For general information only. The sample house is made up. See [Use at your own risk](#use-at-your-own-risk).
 
