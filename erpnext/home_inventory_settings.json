@@ -1,0 +1,41 @@
+{
+ "doctype": "DocType",
+ "name": "Home Inventory Settings",
+ "module": "Stock",
+ "custom": 1,
+ "issingle": 1,
+ "fields": [
+  {
+   "fieldname": "enabled",
+   "label": "Photo identify on",
+   "fieldtype": "Check",
+   "default": "1"
+  },
+  {
+   "fieldname": "model",
+   "label": "Claude model",
+   "fieldtype": "Data",
+   "default": "claude-opus-5-5"
+  },
+  {
+   "fieldname": "effort",
+   "label": "Effort (low is fastest)",
+   "fieldtype": "Select",
+   "options": "low\nmedium\nhigh",
+   "default": "low"
+  },
+  {
+   "fieldname": "anthropic_api_key",
+   "label": "Anthropic API key",
+   "fieldtype": "Password",
+   "length": 200
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1
+  }
+ ]
+}

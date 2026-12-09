@@ -1,0 +1,186 @@
+{
+ "about": "A made-up house. Every room, box, item and barcode is invented. Barcodes use the GS1 internal-use prefix 2, so they never match a real product.",
+ "company": "Sample Home",
+ "abbr": "SH",
+ "locations": [
+  {
+   "room": "Garage",
+   "storage": "Rack 1",
+   "level": 1,
+   "box": "auto"
+  },
+  {
+   "room": "Garage",
+   "storage": "Rack 1",
+   "level": 2,
+   "box": "auto"
+  },
+  {
+   "room": "Garage",
+   "storage": "Rack 1",
+   "level": 3,
+   "box": "Holiday Lights"
+  },
+  {
+   "room": "Garage",
+   "storage": "Metal Shelf",
+   "level": 1,
+   "loose": true
+  },
+  {
+   "room": "Kitchen",
+   "storage": "Pantry",
+   "level": 1,
+   "box": "auto"
+  },
+  {
+   "room": "Kitchen",
+   "storage": "Pantry",
+   "level": 2,
+   "box": "auto"
+  },
+  {
+   "room": "Basement",
+   "storage": "Metal Shelf",
+   "level": 1,
+   "box": "auto"
+  },
+  {
+   "room": "Basement",
+   "storage": "Metal Shelf",
+   "level": 2,
+   "box": "auto"
+  }
+ ],
+ "stock": [
+  {
+   "box": "B001",
+   "items": [
+    {
+     "item_name": "Cordless Drill 20V",
+     "group": "power tools",
+     "qty": 1,
+     "barcode": "2000000000015",
+     "notes": "Yellow, battery and charger in the case"
+    },
+    {
+     "item_name": "Tape Measure 25 ft",
+     "group": "tools",
+     "qty": 2
+    },
+    {
+     "item_name": "Painter's Tape",
+     "group": "hardware",
+     "qty": 3,
+     "notes": "Blue, 1.4 in wide"
+    }
+   ]
+  },
+  {
+   "box": "B002",
+   "items": [
+    {
+     "item_name": "Extension Cord 25 ft",
+     "group": "household",
+     "qty": 2
+    },
+    {
+     "item_name": "Assorted Wood Screws Bag",
+     "group": "hardware",
+     "qty": 1,
+     "uom": "Nos",
+     "notes": "Bag, about 150 pieces (estimate)"
+    }
+   ]
+  },
+  {
+   "box": "Holiday Lights",
+   "items": [
+    {
+     "item_name": "String Lights 100 LED",
+     "group": "household",
+     "qty": 4
+    },
+    {
+     "item_name": "Extension Cord 25 ft",
+     "group": "household",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "box": "Garage Metal Shelf L1 Open",
+   "items": [
+    {
+     "item_name": "Work Gloves",
+     "group": "household",
+     "qty": 2,
+     "uom": "Pair"
+    }
+   ]
+  },
+  {
+   "box": "B003",
+   "items": [
+    {
+     "item_name": "Spaghetti 1 lb",
+     "group": "groceries",
+     "qty": 3,
+     "expiry": "2027-01-20",
+     "barcode": "2000000000039"
+    },
+    {
+     "item_name": "Canned Tomatoes 28 oz",
+     "group": "groceries",
+     "qty": 4,
+     "expiry": "2027-01-12"
+    },
+    {
+     "item_name": "Canned Tomatoes 28 oz",
+     "group": "groceries",
+     "qty": 4,
+     "expiry": "2027-09-30"
+    }
+   ]
+  },
+  {
+   "box": "B004",
+   "items": [
+    {
+     "item_name": "Peanut Butter 16 oz",
+     "group": "groceries",
+     "qty": 2,
+     "expiry": "2027-06-30",
+     "barcode": "200000000004"
+    },
+    {
+     "item_name": "Spaghetti 1 lb",
+     "group": "groceries",
+     "qty": 2,
+     "expiry": "2027-08-15"
+    }
+   ]
+  },
+  {
+   "box": "B005",
+   "items": [
+    {
+     "item_name": "AA Batteries 24-pack",
+     "group": "household",
+     "qty": 2,
+     "barcode": "2000000000022"
+    }
+   ]
+  },
+  {
+   "box": "B006",
+   "items": [
+    {
+     "item_name": "Light Bulbs A19 4-pack",
+     "group": "household",
+     "qty": 3
+    }
+   ]
+  }
+ ]
+}

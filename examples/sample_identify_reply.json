@@ -1,0 +1,22 @@
+{
+ "_note": "A recorded sample reply in the shape of a Messages API response. It is invented for the demo; no API call is made.",
+ "_photo_size": [
+  1568,
+  1176
+ ],
+ "id": "msg_sample",
+ "type": "message",
+ "role": "assistant",
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "content": [
+  {
+   "type": "text",
+   "text": "{\"photo_note\": \"Top layer of a pantry box; items underneath are not visible.\", \"lines\": [{\"item_name\": \"Spaghetti 1 lb\", \"group\": \"groceries\", \"qty\": 2, \"uom\": \"Nos\", \"estimated\": false, \"expiry\": \"2027-01-20\", \"confidence\": \"high\", \"bbox\": [96, 310, 612, 905], \"barcode\": \"\", \"existing\": \"Spaghetti 1 lb\", \"note\": \"Two boxes, front row\"}, {\"item_name\": \"Black Beans 15 oz\", \"group\": \"groceries\", \"qty\": 3, \"uom\": \"Nos\", \"estimated\": false, \"expiry\": \"2027-11-30\", \"confidence\": \"high\", \"bbox\": [640, 420, 1010, 820], \"barcode\": \"2000000000053\", \"existing\": \"\", \"note\": \"Three cans, same date\"}, {\"item_name\": \"Peanut Butter 16 oz\", \"group\": \"groceries\", \"qty\": 1, \"uom\": \"Nos\", \"estimated\": false, \"expiry\": \"2027-06-30\", \"confidence\": \"high\", \"bbox\": [1040, 380, 1290, 790], \"barcode\": \"\", \"existing\": \"Peanut Butter 16 oz\", \"note\": \"One jar, label facing front\"}, {\"item_name\": \"Tomatoes Canned 28 oz\", \"group\": \"groceries\", \"qty\": 2, \"uom\": \"Nos\", \"estimated\": false, \"expiry\": \"2027-09-30\", \"confidence\": \"medium\", \"bbox\": [1310, 330, 1520, 800], \"barcode\": \"\", \"existing\": \"\", \"note\": \"Two large cans, brand not readable\"}, {\"item_name\": \"Foil packet, contents unknown\", \"group\": \"household\", \"qty\": 1, \"uom\": \"Nos\", \"estimated\": true, \"expiry\": \"\", \"confidence\": \"low\", \"bbox\": [300, 930, 520, 1110], \"barcode\": \"\", \"existing\": \"\", \"note\": \"Unlabelled packet, brand not readable; maybe a spice mix\"}]}"
+  }
+ ],
+ "usage": {
+  "input_tokens": 4100,
+  "output_tokens": 620
+ }
+}

@@ -1,0 +1,33 @@
+# secrets and local config
+.env
+.env.*
+!.env.example
+*.local.json
+settings.local.json
+*.pem
+*.key
+
+# python / node
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# outputs
+out/
+*.log
+.DS_Store
+
+# books data never belongs in git
+backups/
+*.bak
+ledger*.json
+!sample_data/ledger_empty.json
+bank_export*.json
+statements/
+
+# photos, label output and inventory exports never belong in git
+photos/
+*.pdf
+!docs/*.pdf
+inventory_export*.json

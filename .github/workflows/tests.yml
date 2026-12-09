@@ -1,0 +1,33 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: unit tests (label tests are skipped without qrcode and reportlab)
+        run: python -m unittest discover -s tests -v
+      - name: label PDF tests with the optional packages
+        run: |
+          python -m pip install qrcode reportlab
+          python -m unittest discover -s tests -p "test_labels.py" -v
+      - name: offline demo
+        run: python examples/demo.py
+      - name: privacy scan
+        run: python tools/privacy_scan.py --quiet .
+  screen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: syntax check of the ERPNext screen
+        run: node --check erpnext/home_inventory_page.js
