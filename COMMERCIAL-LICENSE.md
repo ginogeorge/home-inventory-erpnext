@@ -8,7 +8,7 @@ The code is free under the [PolyForm Noncommercial License 1.0.0](LICENSE) for n
 
 ## Paid: commercial use
 
-Any other use needs a commercial license from ginojohn.com. Examples:
+Any other use needs a commercial license from Gino John. Examples:
 
 - running it, or something based on it, inside a business;
 - offering it as a paid or hosted service;
@@ -23,4 +23,4 @@ Contact me through [ginojohn.com/contact](https://ginojohn.com/contact) with you
 
 ## Contributions
 
-By sending a pull request, you agree that ginojohn.com may use and license your contribution under both the noncommercial license and commercial licenses.
+By sending a pull request, you agree that Gino John may use and license your contribution under both the noncommercial license and commercial licenses.
